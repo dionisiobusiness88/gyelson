@@ -55,29 +55,42 @@
 
 <!-- ============ HERO ============ -->
 <header class="hero">
-  <div class="container">
-    <div class="row align-items-center g-4 g-lg-5">
-      <div class="col-lg-6 order-2 order-lg-1">
-        <p class="kicker kicker-line">Hair Studio · Margao</p>
-        <h1 class="display-title">Hair that leaves<br><em>looking finished.</em></h1>
-        <p class="lead-copy">Precision cuts, considered colour and a glossy finish, with Schwarzkopf Professional.</p>
+  <!-- Mobile: full-screen photo behind the text -->
+  <div class="hero-bg d-lg-none" aria-hidden="true">
+    <img src="assets/img/burgundy-layers.webp" alt="" width="653" height="1020" fetchpriority="high">
+  </div>
+
+  <div class="container hero-inner">
+    <div class="row align-items-center g-4 g-xl-5">
+      <div class="col-lg-5 hero-copy">
+        <p class="kicker kicker-line">Hair Studio · Margao, Goa</p>
+        <h1 class="display-title">Hair,<br><em>beautifully</em><br>finished.</h1>
+        <p class="lead-copy">Precision cuts, rich colour and glossy styling with Schwarzkopf Professional, at our studio in Margao.</p>
         <div class="hero-actions">
           <a href="https://wa.me/919373284729?text=Hi%20Gyelson!%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn-glow btn-lg">Book on WhatsApp</a>
           <a href="tel:+919373284729" class="quiet-link">or call 093732 84729 <span aria-hidden="true">→</span></a>
         </div>
-        <ul class="hero-facts list-unstyled">
-          <li><span>01</span>Cut</li>
-          <li><span>02</span>Colour</li>
-          <li><span>03</span>Care</li>
-        </ul>
+        <p class="hero-services">Cuts <i>·</i> Colour <i>·</i> Balayage <i>·</i> Blonding <i>·</i> Care</p>
       </div>
-      <div class="col-lg-6 order-1 order-lg-2">
-        <div class="hero-visual">
-          <img src="assets/img/storefront.webp" alt="The Gyelson Hair Studio storefront in Margao at night, with its backlit sign" width="765" height="1020">
-          <div class="hero-badge">
-            <span class="dot" aria-hidden="true"></span>
-            <span><b>Margao, Goa</b><a href="https://share.google/A17H6QyEhgUDyySD3" target="_blank" rel="noopener">Directions →</a></span>
-          </div>
+
+      <!-- Desktop: editorial collage of real client work -->
+      <div class="col-lg-7 d-none d-lg-block">
+        <div class="hero-collage">
+          <figure class="hc hc-1">
+            <img src="assets/img/burgundy-layers.webp" alt="Burgundy layered cut with curtain fringe" width="653" height="1020" fetchpriority="high">
+            <figcaption>Burgundy layers</figcaption>
+          </figure>
+          <figure class="hc hc-2">
+            <img src="assets/img/red-balayage.webp" alt="Red balayage on long wavy hair" width="765" height="1020">
+            <figcaption>Red balayage</figcaption>
+          </figure>
+          <figure class="hc hc-3">
+            <img src="assets/img/chocolate-waves.webp" alt="Chocolate brown hair with glossy waves" width="711" height="1020">
+            <figcaption>Chocolate waves</figcaption>
+          </figure>
+          <a class="hero-badge" href="https://share.google/A17H6QyEhgUDyySD3" target="_blank" rel="noopener">
+            <span class="dot" aria-hidden="true"></span><b>Margao, Goa</b><span class="go">Directions →</span>
+          </a>
         </div>
       </div>
     </div>
@@ -366,6 +379,10 @@
         <p class="kicker">Visit</p>
         <h2 class="section-title">Find the studio</h2>
         <p>We're a street-front studio in <strong>Margao, Goa</strong>. Look for the black sign with <em>GYELSON · Hair Studio</em> lit in white.</p>
+        <figure class="sign-photo">
+          <img src="assets/img/storefront.webp" alt="The Gyelson Hair Studio storefront at night with its lit sign" loading="lazy" width="765" height="1020">
+          <figcaption>Look for this sign.</figcaption>
+        </figure>
         <dl class="visit-list">
           <dt>Call / WhatsApp</dt>
           <dd class="phone-big"><a class="link-glow" href="tel:+919373284729">093732 84729</a> · <a class="link-glow" href="https://wa.me/919373284729?text=Hi%20Gyelson!%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">WhatsApp</a></dd>

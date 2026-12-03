@@ -16,10 +16,11 @@ document.addEventListener("DOMContentLoaded", () => {
   $("#year").textContent = new Date().getFullYear();
 
   /* Navbar background + back-to-top button on scroll */
-  const nav = $("#mainNav"), toTop = $("#toTop");
+  const nav = $("#mainNav"), toTop = $("#toTop"), waFloat = $(".wa-float");
   const onScroll = () => {
     nav.classList.toggle("scrolled", window.scrollY > 40);
     toTop.classList.toggle("show", window.scrollY > 700);
+    waFloat?.classList.toggle("show", window.scrollY > window.innerHeight * 0.6);
   };
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
