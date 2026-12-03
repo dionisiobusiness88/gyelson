@@ -1,11 +1,10 @@
 /* Gyelson Hair Studio — page behaviour
    ------------------------------------------------------------------
-   SETTINGS: add the studio's WhatsApp number here (country code, digits
-   only, e.g. "919876543210"). When it's filled in, the booking form sends
-   straight to WhatsApp and a Call / WhatsApp row appears under "Visit".
-   While it's empty, bookings go through Instagram DM.                  */
+   SETTINGS: the studio's WhatsApp number (country code + number, digits
+   only). Bookings open WhatsApp with the message filled in. If this is
+   ever emptied, bookings fall back to Instagram DM.                    */
 const STUDIO = {
-  whatsapp: "",
+  whatsapp: "919373284729",
   instagram: "gyelson_hair_studio",
 };
 
@@ -116,10 +115,4 @@ document.addEventListener("DOMContentLoaded", () => {
     if (announce) bootstrap.Toast.getOrCreateInstance($("#copyToast")).show();
   }
 
-  /* Show phone row only when a number is configured */
-  if (STUDIO.whatsapp) {
-    const pretty = "+" + STUDIO.whatsapp.replace(/^(\d{2})(\d{5})(\d{5})$/, "$1 $2 $3");
-    const link = $("#phoneLink"); link.textContent = pretty; link.href = `https://wa.me/${STUDIO.whatsapp}`;
-    $$(".js-phone-row").forEach(el => el.classList.remove("d-none"));
-  }
 });

@@ -16,10 +16,13 @@ Built by **Dionisio Marc Ribeiro (Roll No. 26120426)**, Web Development final pr
 ## Sections
 Hero · Studio · Services (tabs) · Lookbook (filter + full-screen carousel) · First visit steps · Reviews/Instagram · Booking form · Visit (map) · FAQ
 
+## Contact
+Phone / WhatsApp: **093732 84729**. It appears in the menu, hero, Visit section and footer, with a floating WhatsApp button.
+
 ## Booking form
 The form checks the details and builds a ready-to-send booking message.
-- **Now:** it copies the message and opens the studio's Instagram chat.
-- **Later:** put the studio's WhatsApp number in `js/app.js`, e.g. `whatsapp: "919876543210"`. The form will then open WhatsApp with the message filled in, and a "Call / WhatsApp" line appears under Visit.
+- **Now:** it opens WhatsApp (93732 84729) with the message filled in. An Instagram fallback is offered too.
+- To change the number, edit `whatsapp` in `js/app.js`. If it is left empty, the form falls back to Instagram DM.
 
 ## Photos
 `assets/img/` holds the studio's photos (storefront, lounge and four client looks), compressed to WebP.
