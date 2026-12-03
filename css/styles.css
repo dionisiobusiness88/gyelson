@@ -195,6 +195,12 @@ input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(.8); }
 .sign-card { position: absolute; left: 0; bottom: 0; width: 150px; margin: 0; padding: 8px 8px 10px; background: var(--ivory); border-radius: 14px; box-shadow: 0 20px 40px rgba(0,0,0,.5); transform: rotate(-3deg); }
 .sign-card img { width: 100%; height: auto; aspect-ratio: 4 / 4.6; object-fit: cover; object-position: top; border-radius: 9px; display: block; }
 .sign-card figcaption { color: var(--ink); font-size: .6rem; white-space: nowrap; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; text-align: center; margin-top: 7px; }
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .visit-tiles { grid-template-columns: repeat(3, 1fr); max-width: none; }
+  .visit-tiles .vt:not(.vt-main)::after { display: none; }
+  .visit-tiles .vt:not(.vt-main) .vt-txt b { font-size: .9rem; }
+  .map-wrap { height: 400px; }
+}
 @media (max-width: 575.98px) {
   .map-stage { padding: 0 0 30px 22px; }
   .map-wrap { height: 320px; }
